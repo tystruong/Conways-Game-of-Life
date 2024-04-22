@@ -1,0 +1,112 @@
+@verdi rc file Version 1.0
+[General]
+saveDB = TRUE
+relativePath = FALSE
+saveSingleView = FALSE
+saveNWaveWinId = 
+VerdiVersion = Verdi_Q-2020.03-SP2-8
+[KeyNote]
+Line1 = Automatic Backup 0
+Line2 = Save Open Database Information: Yes
+Line3 = Path Option: Absolute Paths
+Line4 = Windows Option: All Windows
+[OneSearch]
+isExisted = TRUE
+[TestBench]
+ConstrViewShow = 0
+InherViewShow = 0
+FSDBMsgShow = 0
+AnnotationShow = 0
+Console = FALSE
+powerDumped = 0
+[fusa]
+fdb_server = 
+fdb_proj = 
+fdb_campaign = 
+fdb_tool = 
+[hb]
+postSimFile = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/build/sim-syn-rundir/waveform.fsdb
+syncTime = 0
+viewport = 0 31 1920 1091 0 0 230 898
+activeNode = "clk_gen_ds_tb"
+activeScope = "clk_gen_ds_tb"
+activeFile = "v/clk_gen_ds_tb.v"
+interactiveMode = False
+viewType = Source
+simulatorMode = False
+sourceBeginLine = 6
+baMode = False
+srcLineNum = True
+AutoWrap = True
+IdentifyFalseLogic = False
+syncSignal = False
+traceMode = Hierarchical
+showTraceInSchema = True
+paMode = False
+funcMode = False
+powerAwareAnnot = True
+amsAnnot = True
+traceCrossHier = True
+DnDtraceCrossHierOnly = True
+traceIncTopPort = False
+leadingZero = False
+signalPane = True
+SourceVerticalScrollLines = 1
+Scope1 = "clk_gen_ds_tb"
+sdfDesign = clk_gen_ds
+sdfFile = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/build/syn-rundir/clk_gen_ds.mapped.sdf
+sdfCheckUndef = FALSE
+simFlow = FALSE
+[hb.design]
+importCmd = "-full64" "-dbdir" "/home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/build/sim-syn-rundir/simv.daidir" 
+invokeDir = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds
+[hb.sourceTab.1]
+scope = clk_gen_ds_tb
+File = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/v/clk_gen_ds_tb.v
+Line = 7
+[nMemoryManager]
+WaveformFile = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/build/sim-syn-rundir/waveform.fsdb
+UserActionNum = 0
+nMemWindowNum = 0
+[wave.0]
+viewPort = 0 25 1920 451 100 65
+primaryWindow = TRUE
+SessionFile = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/verdiLog/novas_autosave.ses.wave.0
+displayGrid = FALSE
+hierarchicalName = FALSE
+snap = TRUE
+displayLeadingZeros = FALSE
+fixDelta = FALSE
+displayCursorMarker = FALSE
+autoUpdate = FALSE
+highlightGlitchs = FALSE
+waveformSyncCursorMarker = FALSE
+waveformSyncHorizontalRange = FALSE
+waveformSyncVerticalscroll = FALSE
+displayErrors = TRUE
+displayMsgSymbols = TRUE
+showMsgDescriptions = TRUE
+autoFit = FALSE
+displayDeltaY = FALSE
+centerCursor = FALSE
+[wave.1]
+viewPort = 0 25 1920 451 100 65
+primaryWindow = FALSE
+SessionFile = /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/verdiLog/novas_autosave.ses.wave.1
+displayGrid = FALSE
+hierarchicalName = FALSE
+snap = TRUE
+displayLeadingZeros = FALSE
+fixDelta = FALSE
+displayCursorMarker = FALSE
+autoUpdate = FALSE
+highlightGlitchs = FALSE
+waveformSyncCursorMarker = FALSE
+waveformSyncHorizontalRange = FALSE
+waveformSyncVerticalscroll = FALSE
+displayErrors = TRUE
+displayMsgSymbols = TRUE
+showMsgDescriptions = TRUE
+autoFit = FALSE
+displayDeltaY = FALSE
+centerCursor = FALSE

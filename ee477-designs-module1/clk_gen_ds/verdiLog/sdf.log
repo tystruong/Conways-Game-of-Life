@@ -1,0 +1,10 @@
+Summary of valid data for /home/tysonlt/ee477/ee477-designs-module1/clk_gen_ds/build/syn-rundir/clk_gen_ds.mapped.sdf:
+
+        63 CELL(s)
+         0 PATHCONSTRAINT(s)
+         0 INTERCONNECT(s)
+       122 IOPATH(s)
+       132 PORTDELAY(s)
+Data version: 1.41
+Current version: 1.41
+PathConstraint(0) InterConnect(0) IOPath(122) PortDelay(132)
